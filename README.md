@@ -17,3 +17,4 @@ Data presented in each annual report can the found in the folder `report_data/{y
 The list below provides direct links to the data for each annual report:
 
  * [2023](https://github.com/NIVANorge/teotil3_reporting/tree/main/report_data/2023)
+ * [2024](https://github.com/NIVANorge/teotil3_reporting/tree/main/report_data/2024)
